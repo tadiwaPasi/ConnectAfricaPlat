@@ -88,6 +88,8 @@ export const Button: React.FC<ButtonProps> = ({
 
     if (variant === 'outline' || variant === 'ghost') {
       base.color = Colors.primary;
+    } else if (variant === 'primary') {
+      base.color = Colors.background; // Dark text on green primary
     } else {
       base.color = Colors.text;
     }
