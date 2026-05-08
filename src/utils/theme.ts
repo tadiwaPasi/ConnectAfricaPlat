@@ -1,35 +1,36 @@
 // Connect Africa Design System
 // Premium fintech, Web3 native, African innovation
+// Based on official design system at /home/team/shared/design/
 
 export const Colors = {
   // Primary Dark Theme
-  background: '#0a0f1a',
-  surface: '#111827',
-  surfaceLight: '#1f2937',
-  card: '#1a2234',
+  background: '#1a1a1a',
+  surface: '#242424',
+  surfaceLight: '#2e2e2e',
+  card: '#242424',
   
   // Accents
-  primary: '#00D68F',      // Green
-  secondary: '#0095FF',    // Electric Blue
+  primary: '#02e390',      // Vibrant Green
+  secondary: '#02e390',    // Consolidated to Brand Green
   accent: '#00B377',       // Darker Green
   
   // Text
   text: '#FFFFFF',
-  textSecondary: '#9CA3AF',
+  textSecondary: '#8E9BAE',
   textMuted: '#6B7280',
   
   // Status
-  success: '#10B981',
+  success: '#02e390',
   warning: '#F59E0B',
   error: '#EF4444',
   info: '#3B82F6',
   
   // Borders
-  border: '#374151',
-  borderLight: '#4B5563',
+  border: '#333333',
+  borderLight: '#444444',
   
   // Special
-  gradientStart: '#00D68F',
+  gradientStart: '#02e390',
   gradientEnd: '#0095FF',
   gold: '#FFD700',
   purple: '#8B5CF6',
