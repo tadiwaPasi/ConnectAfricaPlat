@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+
+# Coverage
+coverage/
+coverage.json
+
+# Artifacts
+artifacts/
+cache/
+typechain/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Deployment data
+deployments.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Testing
+*.test.js
+*.test.ts
