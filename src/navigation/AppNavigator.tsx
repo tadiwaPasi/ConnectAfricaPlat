@@ -2,7 +2,7 @@ import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, Image } from 'react-native';
 import { useApp } from '../context/AppContext';
 import { Colors, Spacing, FontSizes, FontWeights, BorderRadius } from '../utils/theme';
 
@@ -119,7 +119,11 @@ export const AppNavigator = () => {
   if (isLoading) {
     return (
       <View style={styles.loading}>
-        <Text style={styles.loadingText}>Connect Africa</Text>
+        <Image 
+          source={require('../../assets/logo_main.png')}
+          style={styles.loadingLogo}
+          resizeMode="contain"
+        />
       </View>
     );
   }
@@ -153,6 +157,10 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.background,
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  loadingLogo: {
+    width: 100,
+    height: 100,
   },
   loadingText: {
     color: Colors.primary,

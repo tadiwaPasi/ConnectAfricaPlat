@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, SafeAreaView, ScrollView, KeyboardAvoidingView, Platform } from 'react-native';
+import { View, Text, StyleSheet, SafeAreaView, ScrollView, KeyboardAvoidingView, Platform, Image, TouchableOpacity } from 'react-native';
 import { useApp } from '../../context/AppContext';
 import { Button } from '../../components/Button';
 import { Input } from '../../components/Input';
@@ -56,7 +56,11 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ navigation }) => {
       >
         <ScrollView contentContainerStyle={styles.scrollContent}>
           <View style={styles.header}>
-            <Text style={styles.logo}>Connect Africa</Text>
+            <Image 
+              source={require('../../../assets/logo_main.png')}
+              style={styles.logo}
+              resizeMode="contain"
+            />
             <Text style={styles.welcomeText}>Welcome back</Text>
             <Text style={styles.subtitleText}>Sign in to continue</Text>
           </View>
@@ -139,9 +143,8 @@ const styles = StyleSheet.create({
     marginBottom: Spacing.xl,
   },
   logo: {
-    fontSize: FontSizes.xxl,
-    fontWeight: FontWeights.bold,
-    color: Colors.primary,
+    width: 120,
+    height: 120,
     marginBottom: Spacing.lg,
   },
   welcomeText: {
