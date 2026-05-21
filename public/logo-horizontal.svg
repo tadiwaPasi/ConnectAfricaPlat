@@ -1,0 +1,14 @@
+<svg width="400" height="100" viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="100" fill="#0a0f1a" />
+  
+  <!-- Logo Mark -->
+  <g transform="scale(0.5) translate(20, 20)">
+    <path d="M150,60 A60,60 0 1,0 150,140" fill="none" stroke="#0095FF" stroke-width="12" stroke-linecap="round" />
+    <path d="M85,140 L115,60 L145,140 M100,110 L130,110" fill="none" stroke="#00D68F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Logo Text -->
+  <text x="120" y="60" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="#FFFFFF">
+    Connect <tspan fill="#00D68F">Africa</tspan>
+  </text>
+</svg>
